@@ -17,3 +17,6 @@
 ## Aktuelle Meilensteine & Logbuch
 - **[15.12.2026]:** GitHub-Repository und Projektstruktur aufgesetzt.
 - **15.12.2026:** Erster Test-Eintrag.
+- **15.12.2026:** Lokale Ordnerstruktur unter `C:\Homelab` (`GitHub\fisi-homelab`, `VMs`, `ISOs`) ohne OneDrive-Abhängigkeit aufgebaut und Git-Sync (VS Code -> GitHub) verifiziert.
+- **15.12.2026:** VMware Workstation Pro (Version 26H1u1) installiert, Standard-Speicherort für VMs auf `C:\Homelab\VMs` gesetzt und Windows Hypervisor Platform als Unterbau beibehalten.
+- **Nächster Schritt:** Start von Modul 01 (`01-Netzwerk-OPNsense`) – OPNsense-ISO herunterladen, VM anlegen und WAN/LAN-Netzwerke einrichten.
