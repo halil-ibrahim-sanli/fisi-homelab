@@ -16,3 +16,4 @@
 
 ## Aktuelle Meilensteine & Logbuch
 - **[15.12.2026]:** GitHub-Repository und Projektstruktur aufgesetzt.
+- **15.12.2026:** Erster Test-Eintrag.
