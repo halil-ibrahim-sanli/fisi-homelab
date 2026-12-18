@@ -16,6 +16,9 @@ Dokumentation der bisher durchgeführten Kontrollen und Testergebnisse nach der 
 | OPNsense-Installation | Erfolgreich | Installation auf `da0` |
 | Start von virtueller Festplatte | Erfolgreich | Root-Anmeldung möglich |
 | Geordnetes Herunterfahren | Erfolgreich | VM über `Power off system` heruntergefahren |
+| Root-Anmeldung nach Neustart | Erfolgreich | Anmeldung an der OPNsense-Konsole möglich |
+| Anzeige der Netzwerkschnittstellen | Teilweise überprüft | LAN: em0 mit 192.168.1.1/24; WAN: em1 ohne angezeigte IPv4-Adresse |
+| Vorhandensein von `ifconfig` | Erfolgreich | Datei unter `/sbin/ifconfig` vorhanden |
 
 ## 3. Aufgetretener Fehler
 
@@ -33,7 +36,7 @@ Eine eindeutige Ursache für den vorherigen Fehler wurde nicht festgestellt.
 
 Die folgenden Prüfungen sind noch nicht durchgeführt worden:
 
-- Zuordnung und Überprüfung der WAN- und LAN-Schnittstellen.
+- MAC-Adressen der VMware-Netzwerkadapter mit den OPNsense-Schnittstellen em0 und em1 vergleichen und WAN-/LAN-Zuordnung eindeutig überprüfen.
 - Konfiguration der OPNsense-LAN-Adresse `10.10.10.1`.
 - Überprüfung der Netzwerkverbindung zwischen Windows-Host und OPNsense.
 - Erreichbarkeit der OPNsense-Weboberfläche.
@@ -60,3 +63,5 @@ Die OPNsense-Installation auf der virtuellen Festplatte wurde erfolgreich abgesc
 Die grundlegende Netzwerkkonfiguration und die Funktionstests stehen noch aus.
 
 **Status:** Installation erfolgreich; Netzwerkkonfiguration und Tests offen.
+
+Bei der ersten Schnittstellenprüfung wurden LAN (`em0`) mit `192.168.1.1/24` und WAN (`em1`) ohne angezeigte IPv4-Adresse festgestellt. Die endgültige Zuordnung der virtuellen Netzwerkadapter steht noch aus.
